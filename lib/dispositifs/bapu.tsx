@@ -111,8 +111,9 @@ export const DISPOSITIF_BAPU: Dispositif = {
         </p>
         <p>
           Le suivi en BAPU n'est pas limité à un nombre prédéfini de séances : sa durée est
-          déterminée en fonction de ta situation et de tes besoins, évalués par le BAPU. Les consultations sont prises en
-          charge à 100 %, sans avance de frais, mais tu auras besoin de ta carte vitale.
+          déterminée en fonction de ta situation et de tes besoins, évalués par le BAPU. Les
+          consultations sont prises en charge à 100 %, sans avance de frais, mais tu auras besoin de
+          ta carte vitale ou de ton attestation de droits à la Sécurité sociale.
         </p>
       </>
     ),
@@ -123,7 +124,7 @@ export const DISPOSITIF_BAPU: Dispositif = {
           <>
             Sans avance de frais.
             <br />
-            Apporte ta carte vitale
+            Apporte ta carte vitale ou ton attestation de droits à la Sécurité sociale
           </>
         ),
       },
