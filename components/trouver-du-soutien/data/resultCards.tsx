@@ -13,7 +13,7 @@ export const CARD_3040 = (
   <CustomCard
     title="Appelle le 3040"
     subtitle="Ligne d'écoute pour les étudiants en situation de mal-être"
-    description="Des équipes professionnelles disponibles pour t'écouter avec bienveillance, t'informer et t'orienter selon tes besoins."
+    description="Des équipes professionnelles disponibles gratuitement pour t'écouter avec bienveillance, t'informer et t'orienter selon tes besoins."
     image={logo_3040}
     button={
       <Button
