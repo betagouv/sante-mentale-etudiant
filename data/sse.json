@@ -17,7 +17,7 @@
     "address": "2 rue Adolphe Chauvin, Bâtiment D, niveau 2, 95000 Cergy-Pontoise",
     "phone": "01.34.25.60.77",
     "email": "sante@cyu.fr",
-    "website": "https://www.cyu.fr/vie-campus/soin-aide;https://r-sante.cyu.fr/",
+    "website": "https://www.cyu.fr/vie-campus/soin-aide;https://rdv-sante.cyu.fr/",
     "instagram": "",
     "latitude": 49.04345671558298,
     "longitude": 2.0845821570297387,
@@ -842,14 +842,14 @@
   {
     "displayName": "Campus de Troubiran",
     "displayUniversityName": "l'Université de la Guyane",
-    "address": "BP 20792, 97737 Cayenne Cedex",
+    "address": "L'établissement propose un accompagnement assuré par des psychologues et des sophrologues, complété par l'intervention d'étudiants sentinelles en santé mentale.",
     "phone": "05.94.29.50.75",
     "email": "sse@univ-guyane.fr",
-    "website": "",
+    "website": "https://www.guyane-promotion-sante.org/bd_guide/annuaire-des-ressources-inclusion-sociale-et-sante-mentale/",
     "instagram": "",
     "latitude": 4.933044303626691,
     "longitude": -52.30052766147525,
-    "moreInfo": ""
+    "moreInfo": "L'établissement propose un accompagnement assuré par des psychologues et des sophrologues, complété par l'intervention d'étudiants sentinelles en santé mentale formés par Nightline."
   },
   {
     "displayName": "Maison de l'étudiant",
@@ -1941,7 +1941,7 @@
     "instagram": "@sse_lyon2",
     "latitude": 45.74935341602145,
     "longitude": 4.836993911498984,
-    "moreInfo": "À apporter : carte étudiante, carte Vitale ou attestation CPAM à jour, et moyen de paiement."
+    "moreInfo": "À apporter : carte étudiante, carte Vitale ou attestation CPAM à jour, et moyen de paiement. L'accès aux consultations avec un psychiatre ne se fait pas directement : il se fait uniquement sur orientation interne."
   },
   {
     "displayName": "Campus Porte des Alpes",
@@ -1953,7 +1953,7 @@
     "instagram": "@sse_lyon2",
     "latitude": 45.72377032114844,
     "longitude": 4.917325182661174,
-    "moreInfo": "À apporter : carte étudiante, carte Vitale ou attestation CPAM à jour, et moyen de paiement."
+    "moreInfo": "À apporter : carte étudiante, carte Vitale ou attestation CPAM à jour, et moyen de paiement. L'accès aux consultations avec un psychiatre ne se fait pas directement : il se fait uniquement sur orientation interne."
   },
   {
     "displayName": "Paris 8 Vincennes - Saint-Denis",
@@ -2016,16 +2016,16 @@
     "moreInfo": "Ecoute et orientation pour les étudiant·es d’AgroParisTech Palaiseau. Consultations accessibles sur rendez-vous, exclusivement via une réservation en ligne.\nLa rubrique « Santé et bien-être » de l’Université présente l’ensemble de l’offre et des ressources disponibles pour les étudiant·es et doctorant·es : https://www.universite-paris-saclay.fr/vie-de-campus/sante-et-bien-etre\nNotre Pôle Santé mentale s’appuie notamment sur une équipe de professionnels composée de psychiatre et de psychologues.\nNous proposons également à l’ensemble de notre communauté étudiante et doctorante le programme PrISSM (Programme d’Information et de Sensibilisation en Santé Mentale), qui vise à mieux orienter, repérer, aider et ecouter les étudiant·es aux enjeux de santé mentale.\nEnfin, nous avons développé un annuaire de ressources en santé mentale afin de faciliter l’identification des dispositifs et structures d’accompagnement disponibles : https://www.calameo.com/read/007787717de7cdd2f98f5"
   },
   {
-    "displayName": "Maison de la Santé - Centre de Santé/Centre de santé sexuelle et Clinique Ostéobio",
+    "displayName": "Maison de la Santé de l'Université Paris Saclay",
     "displayUniversityName": "l'Université Paris Saclay",
-    "address": "Maison de la Santé de l'Université Paris-Saclay, Bâtiment Bréguet, Aile A, 1er étage, 3 Rue Joliot-Curie, 91190 Gif-sur-Yvette",
+    "address": "Maison de la Santé de l'Université Paris-Saclay, Bâtiment Bréguet - Aile A, 1er étage, 3 rue Joliot-Curie, 91190 Gif-sur-Yvette​",
     "phone": "01.69.15.65.39",
-    "email": "centredesante@universite-paris-saclay.fr​",
+    "email": "sse.contact@universite-paris-saclay.fr",
     "website": "https://www.universite-paris-saclay.fr/vie-de-campus/sante-et-bien-etre",
     "instagram": "",
     "latitude": 48.70876704767622,
     "longitude": 2.163911607985278,
-    "moreInfo": "Consultations et dispositifs accessibles sur rendez-vous, exclusivement via une réservation en ligne, et destinés aux étudiant·es de l’Université Paris-Saclay.\nLa rubrique « Santé et bien-être » de l’Université présente l’ensemble de l’offre et des ressources disponibles pour les étudiant·es et doctorant·es : https://www.universite-paris-saclay.fr/vie-de-campus/sante-et-bien-etre\nNotre Pôle Santé mentale s’appuie notamment sur une équipe de professionnels composée de psychiatre et de psychologues.\nNous proposons également à l’ensemble de notre communauté étudiante et doctorante le programme PrISSM (Programme d’Information et de Sensibilisation en Santé Mentale), qui vise à mieux orienter, repérer, aider et ecouter les étudiant·es aux enjeux de santé mentale.\nEnfin, nous avons développé un annuaire de ressources en santé mentale afin de faciliter l’identification des dispositifs et structures d’accompagnement disponibles : https://www.calameo.com/read/007787717de7cdd2f98f5\n"
+    "moreInfo": "Consultations et dispositifs accessibles sur rendez-vous, exclusivement via une réservation en ligne, et destinés aux étudiant·es de l’Université Paris-Saclay.\nLa rubrique « Santé et bien-être » de l’Université présente l’ensemble de l’offre et des ressources disponibles pour les étudiant·es et doctorant·es : https://www.universite-paris-saclay.fr/vie-de-campus/sante-et-bien-etre\nNotre Pôle Santé mentale s’appuie notamment sur une équipe de professionnels composée de psychiatres, de psychologues, neuropsychologue, infirmière care manager, orthophoniste, addictologue.\nNous proposons également à l’ensemble de notre communauté étudiante et doctorante le programme PrISSM (Programme d’Information et de Sensibilisation en Santé Mentale), qui vise à mieux orienter, repérer, aider et écouter les étudiant·es aux enjeux de santé mentale.\nEnfin, nous avons développé un annuaire de ressources en santé mentale afin de faciliter l’identification des dispositifs et structures d’accompagnement disponibles : https://www.calameo.com/read/007787717de7cdd2f98f5\n"
   },
   {
     "displayName": "Pôle Santé SSE Faculté de Médecine - Le Kremlin Bicêtre​",

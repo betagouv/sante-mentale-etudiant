@@ -114,7 +114,7 @@ export const get_CARD_SSE = (
     <CustomCard
       title={`Contacte le SSE ${sse.displayName}`}
       subtitle={`Service de santé étudiante de ${sse.displayUniversityName}`}
-      description="Consultations avec des psychologue et psychiatres, sans limite de séances, en présentiel dans ton académie."
+      description="Consultations gratuites avec des professionnels de santé, en présentiel dans ton académie."
       button={
         <Button
           priority="secondary"
@@ -148,7 +148,7 @@ export const get_CARD_BAPU = (
     <CustomCard
       title={`Contacte le ${bapu.name}`}
       subtitle={`Bureau d'aide psychologique universitaire de ${bapu.city}`}
-      description="Consultations gratuites avec des psychologues et psychiatres, sans limite de séances, prises en charge à 100% par la Sécu."
+      description="Consultations gratuites avec des professionnels de santé mentale, en présentiel dans les bureaux d'aide psychologique universitaires."
       button={
         <Button
           priority="secondary"
@@ -168,7 +168,7 @@ export const CARD_DEFAULT_BAPU = (
   <CustomCard
     title="Rends-toi au BAPU le plus proche"
     subtitle="Bureau d'aide psychologique universitaire"
-    description="Consultations gratuites avec des psychologues et psychiatres, sans limite de séances, prises en charge à 100% par la Sécu."
+    description="Consultations gratuites avec des professionnels de santé mentale, en présentiel dans les bureaux d'aide psychologique universitaires."
     badges={[BADGE_PROFESSIONELS, BADGE_DAY]}
   />
 );
