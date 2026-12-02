@@ -20,7 +20,7 @@ export const ModalSse = ({ sse }: Props) => {
 
   return (
     <sseModal.Component title={`${sse.displayName}`}>
-      <p>Service de santé de {sse.displayUniversityName}</p>
+      <p>Service de santé étudiante de {sse.displayUniversityName}</p>
       <div className={styles.list}>
         {sse.address && AddressField(sse.address, sse.latitude, sse.longitude)}
         {sse.email &&

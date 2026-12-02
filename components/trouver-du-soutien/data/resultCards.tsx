@@ -114,7 +114,7 @@ export const get_CARD_SSE = (
     <CustomCard
       title={`Contacte le SSE ${sse.displayName}`}
       subtitle={`Service de santé étudiante de ${sse.displayUniversityName}`}
-      description="Consultations avec des psychologue et psychiatres, sans limite de séances, en présentiel dans ton académie."
+      description="Consultations gratuites avec des professionnels de santé, en présentiel dans ton académie."
       button={
         <Button
           priority="secondary"
