@@ -15,7 +15,7 @@ const experts: Expert[] = [
   },
   {
     name: "Arnaud Carré",
-    desc: "Enseignant-chercheur en psychologie, Université Savoie Mont Blanc ; expert Santé publique France",
+    desc: "Professeur des Universités en Psychopathologie, Psychologue clinicien, Chargé de mission Santé et Bien-Être à l’Université Savoie Mont Blanc",
   },
   {
     name: "Valérie Casin",
