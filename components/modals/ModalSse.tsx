@@ -37,7 +37,10 @@ export const ModalSse = ({ sse }: Props) => {
           ))}
         {sse.instagram &&
           splitAndCleanString(sse.instagram).map((w, idx) => (
-            <React.Fragment key={`instagram__${idx}`}> {WebsiteField(w, idx)}</React.Fragment>
+            <React.Fragment key={`instagram__${idx}`}>
+              {" "}
+              {WebsiteField(w, idx, "Instagram")}
+            </React.Fragment>
           ))}
         {sse.moreInfo && MoreInfoField(sse.moreInfo)}
         <Disclaimer>

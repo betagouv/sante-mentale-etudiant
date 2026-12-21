@@ -362,5 +362,18 @@
     "email": "",
     "professionals": "",
     "website": "https://www.crous-paris.fr/social-et-accompagnement/le-service-social-du-crous-de-paris/bapu-bureaux-daide-psychologique-universitaire/"
+  },
+  {
+    "name": "BAPU Association Gaston Mialaret ",
+    "city": "Caen",
+    "address": "Campus 1 – Bâtiment l’Oxygène\n(Face au Stadium-Arrêt de Tram CROUS/SUAPS)\n23 Avenue de Bruxelles\n14000 Caen",
+    "latitude": 49.19328728379991,
+    "longitude": -0.36391045421354073,
+    "openingHours": "Lundi-mardi de 8h30 à 12h30/ 13h00-17h30, mercredi de 8h30 à 12h00 et jeudi de 8h30 à 12h30 et de 13h00 à 16h30.",
+    "eligibility": "Tous les étudiants de 18 à 28 ans sont admis",
+    "phone": "02 31 26 49 00",
+    "email": "bapu@mialaret.asso.fr",
+    "professionals": "Psychiatre;Psychologues;",
+    "website": "https://mialaret.asso.fr/bapu-structures/"
   }
 ]

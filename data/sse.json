@@ -1084,36 +1084,36 @@
     "displayUniversityName": "l'Université de Lorraine",
     "address": "23 Boulevard Albert Ier, 54000 Nancy",
     "phone": "03.72.74.05.71",
-    "email": "sse-social-nancy@univ-lorraine.fr",
-    "website": "https://www.univ-lorraine.fr/welcome/le-sse-service-de-sante-etudiante/",
+    "email": "",
+    "website": "https://rdv-sse.univ-lorraine.fr/",
     "instagram": "",
-    "latitude": 48.695499114970936,
-    "longitude": 6.166809552165309,
-    "moreInfo": ""
+    "latitude": 48.693758,
+    "longitude": 6.166315,
+    "moreInfo": "Des consultations psychiatriques sont également proposées, mais ne sont pas accessibles en prise de rendez-vous directe. Si nécessaire, le psychologue organise un rendez-vous avec le psychiatre à l’issue d’une consultation."
   },
   {
     "displayName": "Centre du Vélodrome",
     "displayUniversityName": "l'Université de Lorraine",
     "address": "6 Rue Jacques Callot, 54500 Vandœuvre-lès-Nancy",
     "phone": "03.72.74.05.51",
-    "email": "sse-social-nancy@univ-lorraine.fr",
-    "website": "https://www.univ-lorraine.fr/welcome/le-sse-service-de-sante-etudiante/",
+    "email": "",
+    "website": "https://rdv-sse.univ-lorraine.fr/",
     "instagram": "",
     "latitude": 48.66638092967765,
     "longitude": 6.164638525180432,
-    "moreInfo": ""
+    "moreInfo": "Des consultations psychiatriques sont également proposées, mais ne sont pas accessibles en prise de rendez-vous directe. Si nécessaire, le psychologue organise un rendez-vous avec le psychiatre à l’issue d’une consultation."
   },
   {
     "displayName": "Site Metz",
     "displayUniversityName": "l'Université de Lorraine",
     "address": "Bâtiment Simone Veil, Île du Saulcy, 57012 Metz",
     "phone": "03.72.74.05.40",
-    "email": "sse-social-metz@univ-lorraine.fr",
-    "website": "https://www.univ-lorraine.fr/welcome/le-sse-service-de-sante-etudiante/",
+    "email": "sse-metz-handicap@univ-lorraine.fr",
+    "website": "https://rdv-sse.univ-lorraine.fr/",
     "instagram": "",
-    "latitude": 49.12023535410686,
-    "longitude": 6.162616881030003,
-    "moreInfo": ""
+    "latitude": 49.119952,
+    "longitude": 6.161898,
+    "moreInfo": "Des consultations psychiatriques sont également proposées, mais ne sont pas accessibles en prise de rendez-vous directe. Si nécessaire, le psychologue organise un rendez-vous avec le psychiatre à l’issue d’une consultation."
   },
   {
     "displayName": "Site Epinal",
@@ -1768,7 +1768,7 @@
     "displayUniversityName": "l'Université des Antilles",
     "address": "RDC, Bâtiment UFR SEN, Campus de Fouillole, 97110 Pointe-à-Pitre",
     "phone": "05.90.48.33.11",
-    "email": "soly.foy@univ-antilles.fr",
+    "email": "accueil.sse.antilles@univ-antilles.fr",
     "website": "https://www.univ-antilles.fr/service-de-sante-etudiante-sse",
     "instagram": "",
     "latitude": 16.22447271410915,
@@ -1780,11 +1780,23 @@
     "displayUniversityName": "l'Université des Antilles",
     "address": "RDC, Bâtiment administration, Campus de Schoelcher, 97233 Schœlcher",
     "phone": "05.96.72.73.15",
-    "email": "soly.foy@univ-antilles.fr",
+    "email": "accueil.sse.antilles@univ-antilles.fr",
     "website": "https://www.univ-antilles.fr/service-de-sante-etudiante-sse",
     "instagram": "",
     "latitude": 14.619968207679909,
     "longitude": -61.09473341865819,
+    "moreInfo": ""
+  },
+  {
+    "displayName": "SSE du Camp Jacob",
+    "displayUniversityName": "l'Université des Antilles",
+    "address": "Service de Santé Étudiante de l’Université des Antilles 97120 Route du Camp Jacob, 97100 Saint-Claude, Guadeloupe",
+    "phone": "05.90.48.33.62",
+    "email": "accueil.sse.antilles@univ-antilles.fr",
+    "website": "https://www.univ-antilles.fr/service-de-sante-etudiante-sse",
+    "instagram": "",
+    "latitude": 16.027615132340454,
+    "longitude": -61.69332607641783,
     "moreInfo": ""
   },
   {
@@ -2493,6 +2505,18 @@
     "instagram": "",
     "latitude": -12.845332242822646,
     "longitude": 45.188069680801334,
+    "moreInfo": ""
+  },
+  {
+    "displayName": "Centre de santé étudiante La Clairière",
+    "displayUniversityName": "l'ENS Lyon",
+    "address": "15 parvis René Descartes, BP 7000, 69342 Lyon Cedex 07",
+    "phone": "04.37.37.60.00",
+    "email": "",
+    "website": "https://sante-etudiante.ens-lyon.fr/",
+    "instagram": "",
+    "latitude": 45.73362315110007,
+    "longitude": 4.833492611468263,
     "moreInfo": ""
   }
 ]
