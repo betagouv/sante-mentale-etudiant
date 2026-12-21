@@ -38,11 +38,11 @@ export const PhoneField = (phone: string, idx?: number) => (
   </div>
 );
 
-export const WebsiteField = (website: string, idx?: number) => (
+export const WebsiteField = (website: string, idx?: number, label = "Site internet") => (
   <div>
     <span className="fr-icon--sm fr-icon-global-line" />
     <span className={styles.title}>
-      Site internet {idx && idx >= 1 ? `${(idx + 1).toString()} ` : ""}:
+      {label} {idx && idx >= 1 ? `${(idx + 1).toString()} ` : ""}:
     </span>
     <ExternalLink href={website} className={styles.link}>
       {website}
